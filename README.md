@@ -1,3 +1,5 @@
+For original version check other repository.
+
 EventPlanner Microservices Application
 A COMP 301 requirements project.
 
